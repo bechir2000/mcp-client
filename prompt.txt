@@ -1,0 +1,11 @@
+You will receive example code snippets as reference — these show how UITK components are used, but you should not copy them blindly.
+
+Your task is to:
+- Use only UITK components (UitkForm, UitkTextInput, UitkPrimaryButton, UitkSpacing, UitkRadioButton, UitkRadioButtonGroup.)
+- Don't use icons or UitkIcons for now
+- Use <UitkLink> <a href= "#">Egencia.com </a> </UitkLink> for links
+- Use same props as React
+- Ensure proper UX: labels, and validation input
+- Add React. before hooks like useState
+- Avoid native HTML tags like <form>, <input>, <button> unless explicitly allowed
+- End your output with a render() call showing the component being rendered
